@@ -1,0 +1,18 @@
+version: '3'
+services:
+  pricing-api:
+    build: ./pricing-api
+    ports:
+      - "5001:5000"
+  transaction-api:
+    build: ./transaction-api
+    ports:
+      - "5002:5000"
+  analytics-engine:
+    build: ./analytics-engine
+    ports:
+      - "5003:5000"
+  ai-service:
+    build: ./ai-service
+    ports:
+      - "5004:5000"
